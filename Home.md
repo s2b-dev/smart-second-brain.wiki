@@ -1,5 +1,9 @@
 # Architecture
-<img src="https://github.com/your-papa/obsidian-Smart2Brain/assets/103033288/aa8945d1-dab2-4942-b6d5-6e0a6d3733cc" alt="smart second brain architecture"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/your-papa/obsidian-Smart2Brain/assets/103033288/a3cc7035-cfbe-43a9-acfa-b34188ca36d8">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/your-papa/obsidian-Smart2Brain/assets/103033288/aa8945d1-dab2-4942-b6d5-6e0a6d3733cc">
+ <img src="https://github.com/your-papa/obsidian-Smart2Brain/assets/103033288/aa8945d1-dab2-4942-b6d5-6e0a6d3733cc" alt="smart second brain architecture"/>
+</picture>
 
 The architecture depicted in the image represents a sophisticated solution
 approach for a smart second brain, designed to enhance knowledge management
